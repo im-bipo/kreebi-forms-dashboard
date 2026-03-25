@@ -1,0 +1,25 @@
+@import "./css/forms-page.css";
+
+.krefrm-app {
+  margin-top: 20px;
+}
+
+.krefrm-page-content {
+  padding-top: 12px;
+}
+
+.krefrm-loading {
+  min-height: 140px;
+  display: grid;
+  place-items: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.krefrm-dashboard-no-integrations {
+  border: 1px dashed #d0d7de;
+  border-radius: 10px;
+  padding: 14px;
+  color: #4b5563;
+  font-size: 13px;
+}

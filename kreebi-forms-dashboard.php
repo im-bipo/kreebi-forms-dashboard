@@ -2,13 +2,14 @@
 
 /**
  * Plugin Name: Kreebi Forms Dashboard
- * Plugin URI: https://wordpress.org/plugins/kreebi-forms-dashboard/
+ * Plugin URI: https://kreebiforms.com/
  * Description: Dashboard and drag-drop form board tools for Kreebi Forms.
  * Version: 1.0.0
+ * Author: Bipin Khatri
+ * Author URI: https://bipo.tech
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Requires Plugins: kreebi-forms
- * Author: Kreebi
  * Text Domain: kreebi-forms-dashboard
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
